@@ -15,10 +15,12 @@
 </p>
 
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
-[![version](https://img.shields.io/badge/version-0.1.0-orange.svg)](./Quilt.csproj)
+[![status](https://img.shields.io/badge/status-essay%20%2B%20sketches-orange.svg)](#)
 [![csharp](https://img.shields.io/badge/language-C%23%2012-blue.svg)](https://dotnet.microsoft.com)
 [![dotnet](https://img.shields.io/badge/.NET--8-purple.svg)](https://dotnet.microsoft.com)
 [![linq](https://img.shields.io/badge/LINQ--native-blueviolet.svg)](#)
+
+> **What is here:** this essay and the C# sketches inside it. There is no package or source file yet, and the sketches have not been compiled or run. The runtime you can use is [quilt](https://github.com/SuperInstance/quilt).
 
 ---
 
